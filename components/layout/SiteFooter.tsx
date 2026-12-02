@@ -101,7 +101,6 @@ export function SiteFooter() {
         </div>
         {isDemo ? (
           <div className="mt-8 space-y-1 text-[0.8125rem] text-mist" data-concept>
-            <p>Concept preview by Lee Enterprises Unlimited.</p>
             <p>{business.name} is a fictional practice used for a design concept.</p>
           </div>
         ) : null}
