@@ -105,6 +105,13 @@ export function SiteFooter() {
             <p>{business.name} is a fictional practice used for a design concept.</p>
           </div>
         ) : null}
+        <p className="mt-4 text-[0.8125rem] text-mist">
+          Built and operated by{" "}
+          <a href="https://leeenterprisesunlimited.com" target="_blank" rel="noopener" className="underline underline-offset-4">
+            Lee Enterprises Unlimited
+          </a>
+          .
+        </p>
         <div className="h-20 md:hidden" aria-hidden="true" />
       </div>
     </footer>
